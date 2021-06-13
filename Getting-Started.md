@@ -1,1 +1,1 @@
-This page will have sections detailing both playing the game and the creation of scenarios
+This page will have sections detailing the basics of both playing the game and the creation of scenarios
