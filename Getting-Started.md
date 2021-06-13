@@ -38,3 +38,15 @@ Finally, we have to register the scenario we just created. This is usually done 
 This line is simultaneously creating a new `Scenario` object and calling the function `registerScenario` with it. The parameters passed to create a new scenario are, in order, a list of the machines which the player will interact with, the machine the player plays with, and the name of the scenario. Here we initialize the scenario with a list of only the established enemy machine the established player machine before making it available to play. And that's it! The scenario is finished! From here you can read through the solution to and details of playing this scenario, or read more about the process of creating scenarios [here]().
 
 ## Playing Through Your Scenario
+
+Now to play through our little demo scenario. Stop here if you would like to figure it out on your own, but first read through the default commands listed [here]() to gain an idea of how things work.
+
+Upon launching the program you will be greeted with a prompt asking you to select one of the scenarios available. Select the one which we just created. At this point you should be entered to the terminal of the player machine.
+
+The command `net` has many uses, but for our purposes we'll want the `-l` and `portscan` options. `net -l` will list all of the devices which are visible to the machine, that is both those connected by a network and those which are directly connected. `net portscan [ip]` which list the ports of the specified ip and what protocols they accept. This is subject to change and will likely be improved upon.
+
+In order to solve this you will first want to call the command `net -l`, and probably `net portscan` if you didn't already know what port is open to what protocol.
+
+Now we'll have to find a way to take advantage of the open port. This can be done with the command `sendpacket`. (sendpacket)[] is used to format a packet and send it to a specified ip. The format of the command is `sendpacket [ip] [port the packet will be received on] [port packet will be sent on] [protocol] [data]`. We can send a command to the enemy machine with the command `sendpacket [ip] 5 5 0 [command]`.
+
+And you're done! You have successfully gained access to the enemy machine!
