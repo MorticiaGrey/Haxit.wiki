@@ -1,5 +1,3 @@
-This page will have sections detailing the basics of both playing the game and the creation of scenarios - Remove this line later
-
 This page will walk you through setting up a basic scenario and then playing through it. Please keep in mind throughout that there's [Documentation]() of everything so if you ever don't know what something does you can check there and it might help to clarify. Failing that, there's a [Discord Server]() available where people would likely be willing to help out!
 
 ## Creating a Basic Scenario
