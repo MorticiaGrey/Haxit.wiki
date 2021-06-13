@@ -14,14 +14,27 @@ In order to accomplish this, we must first create the computer objects and the n
 
 The lines:
 
-`// Init machines`  
 `Computer playerMachine = new Computer();`  
 `Computer enemyMachine = new Computer();`  
 
-`// Commands`  
 `playerMachine.initDefaultCommands();`  
 `enemyMachine.initDefaultCommands();`  
 
-Will first initialize our machines before setting them to having the default commands. More can be read about commands [here]().
+Will first initialize our machines before setting them to having the default commands. More can be read about commands [here](https://github.com/MorticiaGrey/Haxit/wiki/Commands). Next we will initialize the network and add the machines to it.
+
+`Network network = new Network();`
+
+`network.addDevice(playerMachine);`  
+`network.addDevice(enemyMachine);`
+
+Next we'll configure the ports of enemyMachine. More can be read about ports [here](), but in synopsis ports are a place which a processes send and receive traffic from. In this instance we will configure port 5 to accept instructions, the data can be coded as an instruction by marking the packet as protocol 0. When the enemy machine receives a packet on this port it will execute the data as a command. More can be read about packets [here]().
+
+`enemyMachine.networkInterface.ports.add(new Port(5, new int[]{0}));`
+
+Finally, we have to register the scenario we just created. This is usually done by calling `ScenarioRegistry.registerScenario()`, but in this case we only need to call `registerScenario()` because this code is located in the `ScenarioRegistry` file.
+
+`registerScenario(new Scenario(new Computer[]{enemyMachine}, playerMachine, "Default Scenario 1"));`
+
+This line is simultaneously creating a new `Scenario` object and calling the function `registerScenario` with it. The parameters passed to create a new scenario are, in order, a list of the machines which the player will interact with, the machine the player plays with, and the name of the scenario. Here we initialize the scenario with a list of only the established enemy machine the established player machine before making it available to play. And that's it! The scenario is finished! From here you can read through the solution to and details of playing this scenario, or read more about the process of creating scenarios [here]().
 
 ## Playing Through Your Scenario
