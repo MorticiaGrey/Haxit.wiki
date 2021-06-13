@@ -6,7 +6,7 @@ This page will walk you through setting up a basic scenario and then playing thr
 
 This section will deal with the creation of a simple scenario. To be more specific, it will walk you through one of the default scenarios (The first one, 'Default Scenario 1' to be exact) which comes with the game and hopefully give you a basis upon which to create your own scenarios.
 
-The full code for this scenario can be found [here]().
+The full code for this scenario can be found [here](https://pastebin.com/90gchVJB).
 
 Each scenario doesn't have an inherent goal, it could be anything from 'Hack this specific computer' to 'Steal the data off of this secure network', each one is a sandbox of your own design and creation. For this example, we will use a relatively simplistic model of two computers which are in the same network. The object of the scenario will be for the player to gain access to the second computer in the capacity of being able to execute commands.
 
