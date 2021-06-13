@@ -1,0 +1,1 @@
+This will describe how to set up a scenario to play through as well as how to send them to others/use other peoples
