@@ -1,4 +1,4 @@
-Attention! This may not make sense unless you've read (insert getting started)! Proceed at your own risk
+Attention! This may not make sense unless you've read [Getting Started](https://github.com/MorticiaGrey/Haxit/wiki/Getting-Started)! Proceed at your own risk
 
 ## Default Commands
 
