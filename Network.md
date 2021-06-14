@@ -1,6 +1,6 @@
 ## Using in Game
 
-The network is usable in game, though it could do with some automation and fleshing out. The [net]() command will be a general purpose command to measure network related data, but for now it's only capable of doing a portscan and listing the connected devices. There's also the [sendpacket]() command, which as it sounds formats and sends a packet to a specified address.
+The network is usable in game, though it could do with some automation and fleshing out. The [net](https://github.com/MorticiaGrey/Haxit/wiki/net) command will be a general purpose command to measure network related data, but for now it's only capable of doing a portscan and listing the connected devices. There's also the [sendpacket](https://github.com/MorticiaGrey/Haxit/wiki/sendpacket) command, which as it sounds formats and sends a packet to a specified address.
 
 ## Using the API
 
