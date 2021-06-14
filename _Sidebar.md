@@ -8,4 +8,5 @@
 **[Process](https://github.com/MorticiaGrey/Haxit/wiki/Process)**  
 **[Scenarios](https://github.com/MorticiaGrey/Haxit/wiki/Scenarios)**
 
+**[Discovering More Scenarios](https://github.com/MorticiaGrey/Haxit/wiki/Discovering-Scenarios-to-Play)**  
 **[Discord Server](https://discord.gg/RKUXN9k9wQ)**
