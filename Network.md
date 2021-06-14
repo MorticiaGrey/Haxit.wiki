@@ -1,5 +1,3 @@
-This will describe how to use and define networks - remove this line later
-
 ## Using in Game
 
 The network is usable in game, though it could do with some automation and fleshing out. The [net]() command will be a general purpose command to measure network related data, but for now it's only capable of doing a portscan and listing the connected devices. There's also the [sendpacket]() command, which as it sounds formats and sends a packet to a specified address.
