@@ -1,6 +1,6 @@
 ## Using in Game
 
-The filesystem is, as of now, very simplistic in game. There's currently no way to create or delete files or folder but that's coming soon. As of now, the only commands are [ls]() and [cd](). ls lists the files and folders in the current directory, and cd changes the directory to the specified one.
+The filesystem is, as of now, very simplistic in game. There's currently no way to create or delete files or folder but that's coming soon. As of now, the only commands are [ls](https://github.com/MorticiaGrey/Haxit/wiki/ls) and [cd](https://github.com/MorticiaGrey/Haxit/wiki/cd). ls lists the files and folders in the current directory, and cd changes the directory to the specified one.
 
 ## Using the API
 
