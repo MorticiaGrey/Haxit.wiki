@@ -4,7 +4,7 @@
 [Documentation](https://github.com/MorticiaGrey/Haxit/wiki/Documentation)  
 [Filesystem](https://github.com/MorticiaGrey/Haxit/wiki/Filesystem)  
 [Getting Started](https://github.com/MorticiaGrey/Haxit/wiki/Getting-Started)  
-[Network](https://github.com/MorticiaGrey/Haxit/wiki/Network)
+[Network](https://github.com/MorticiaGrey/Haxit/wiki/Network)  
 [Scenarios](https://github.com/MorticiaGrey/Haxit/wiki/Scenarios)
 
 [Discord Server](https://discord.gg/RKUXN9k9wQ)
