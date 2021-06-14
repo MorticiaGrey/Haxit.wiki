@@ -1,5 +1,13 @@
 This page will walk you through setting up a basic scenario and then playing through it. Please keep in mind throughout that there's [Documentation]() of everything so if you ever don't know what something does you can check there and it might help to clarify. Failing that, there's a [Discord Server]() available where people would likely be willing to help out!
 
+## Setting up Your Environment
+
+**Note:** This game is mostly intended for programmers. You can play the game without being one, but it might more difficult. At the moment you need to modify code to an extent in order to make scenarios or load other people's and while this might change in the future for now it's important to know how to edit code to some extent.
+
+This game is programmed in java and it's recommended to be at least slightly familiar with java as well as have an IDE. I use Intellij, but anything can be used.
+
+The code can easily be downloaded by using `git clone [url]` or clicking the download button on the github. Once downloaded it can be edited by opening it as a project in your IDE. Alternatively you can download the jar and import as a library.
+
 ## Creating a Basic Scenario
 
 This section will deal with the creation of a simple scenario. To be more specific, it will walk you through one of the default scenarios (The first one, 'Default Scenario 1' to be exact) which comes with the game and hopefully give you a basis upon which to create your own scenarios.
