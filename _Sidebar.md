@@ -5,6 +5,7 @@
 **[Filesystem](https://github.com/MorticiaGrey/Haxit/wiki/Filesystem)**  
 **[Getting Started](https://github.com/MorticiaGrey/Haxit/wiki/Getting-Started)**  
 **[Network](https://github.com/MorticiaGrey/Haxit/wiki/Network)**  
+**[Process](https://github.com/MorticiaGrey/Haxit/wiki/Process)**  
 **[Scenarios](https://github.com/MorticiaGrey/Haxit/wiki/Scenarios)**
 
 **[Discord Server](https://discord.gg/RKUXN9k9wQ)**
