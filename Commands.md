@@ -6,11 +6,11 @@ Attention! This may not make sense unless you've read [Getting Started](https://
 
 (More will likely be added later)
 
-* [ls]()
-* [cd]()
-* [ping]()
-* [net]()
-* [sendpacket]()
+* [ls](https://github.com/MorticiaGrey/Haxit/wiki/ls)
+* [cd](https://github.com/MorticiaGrey/Haxit/wiki/cd)
+* [ping](https://github.com/MorticiaGrey/Haxit/wiki/ping)
+* [net](https://github.com/MorticiaGrey/Haxit/wiki/net)
+* [sendpacket](https://github.com/MorticiaGrey/Haxit/wiki/sendpacket)
 
 ### Initializing Default Commands
 
