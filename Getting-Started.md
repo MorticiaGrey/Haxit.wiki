@@ -1,4 +1,4 @@
-This page will walk you through setting up a basic scenario and then playing through it. Please keep in mind throughout that there's [Documentation](https://github.com/MorticiaGrey/Haxit/wiki/Documentation) of everything so if you ever don't know what something does you can check there and it might help to clarify. Failing that, there's a [Discord Server]() available where people would likely be willing to help out!
+This page will walk you through setting up a basic scenario and then playing through it. Please keep in mind throughout that there's [Documentation](https://github.com/MorticiaGrey/Haxit/wiki/Documentation) of everything so if you ever don't know what something does you can check there and it might help to clarify. Failing that, there's a [Discord Server](https://discord.gg/RKUXN9k9wQ) available where people would likely be willing to help out!
 
 ## Setting up Your Environment
 
