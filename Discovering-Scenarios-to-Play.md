@@ -1,0 +1,1 @@
+Great! You're set up with haxit, what now? Assuming you've played through the default scenarios, you can join the [discord](https://discord.gg/RKUXN9k9wQ), there's a channel for members to post their custom scenarios and you can even post one yourself!
