@@ -13,3 +13,7 @@ Though the list is named enemyMachines they don't necessarily have to oppose the
 The way the scenario selects between machines to change which will be run. All objects generated will exist but only machines which are passed as part of a scenario and then chosen will be run. The method `Computer.tick()` is called after user input, and only passed machines will have that method called.
 
 ## Creating a Scenario
+
+I've already covered the topic of setting up a basic scenario in [Getting Started](), but there maybe still be questions. Here I'll try to answer them and establish some best practices.
+
+Scenarios are generally meant to be initiated in your `Main()` function. The idea is to establish your scenario, then register it, then call the `EntryPoint.entryPoint()` method to begin the game. If the scenario is going to be sent to others it's likely best to make a new file with a method to set it up, then be able to upload it to pastebin or github and send people a link so they can just copy paste it into their project and call the function. If your scenario is more complicated and includes customization to game classes then it's likely best to use github and make sure everything is in one folder.
