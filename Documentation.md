@@ -1,1 +1,1 @@
-This will be a link to download the javadocs for the library
+There is a javadoc available [here](https://mega.nz/folder/py5HiSwY#tCVNcL-u7vkVBSIX3WcBTw). After downloading that folder double click the file labeled index.html and you will gain access to the documentation.
