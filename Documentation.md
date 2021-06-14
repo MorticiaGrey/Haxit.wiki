@@ -1,1 +1,1 @@
-There is a javadoc available [here](https://mega.nz/folder/py5HiSwY#tCVNcL-u7vkVBSIX3WcBTw). After downloading that folder double click the file labeled index.html and you will gain access to the documentation.
+There is a javadoc available [here](https://mega.nz/folder/tz5mTTrT#oLLgq59X6Eq3dKuSJ1r6aA). After downloading that folder double click the file labeled index.html and you will gain access to the documentation.
