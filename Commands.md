@@ -6,10 +6,17 @@ Attention! This may not make sense unless you've read [Getting Started](https://
 
 (More will likely be added later)
 
-* [ls](https://github.com/MorticiaGrey/Haxit/wiki/ls)
 * [cd](https://github.com/MorticiaGrey/Haxit/wiki/cd)
-* [ping](https://github.com/MorticiaGrey/Haxit/wiki/ping)
+* [cat](https://github.com/MorticiaGrey/Haxit/wiki/cat)
+* [clear](https://github.com/MorticiaGrey/Haxit/wiki/clear)
+* [echo](https://github.com/MorticiaGrey/Haxit/wiki/echo)
+* [edit](https://github.com/MorticiaGrey/Haxit/wiki/edit)
+* [exec (or ./)](https://github.com/MorticiaGrey/Haxit/wiki/exec)
+* [ls](https://github.com/MorticiaGrey/Haxit/wiki/ls)
+* [mkdir](https://github.com/MorticiaGrey/Haxit/wiki/mkdir)
 * [net](https://github.com/MorticiaGrey/Haxit/wiki/net)
+* [ping](https://github.com/MorticiaGrey/Haxit/wiki/ping)
+* [rm](https://github.com/MorticiaGrey/Haxit/wiki/rm)
 * [sendpacket](https://github.com/MorticiaGrey/Haxit/wiki/sendpacket)
 
 ### Initializing Default Commands
