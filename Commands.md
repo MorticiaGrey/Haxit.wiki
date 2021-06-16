@@ -16,6 +16,7 @@ Attention! This may not make sense unless you've read [Getting Started](https://
 * [mkdir](https://github.com/MorticiaGrey/Haxit/wiki/mkdir)
 * [net](https://github.com/MorticiaGrey/Haxit/wiki/net)
 * [ping](https://github.com/MorticiaGrey/Haxit/wiki/ping)
+* [process](https://github.com/MorticiaGrey/Haxit/wiki/process-(command))
 * [rm](https://github.com/MorticiaGrey/Haxit/wiki/rm)
 * [sendpacket](https://github.com/MorticiaGrey/Haxit/wiki/sendpacket)
 * [transfer](https://github.com/MorticiaGrey/Haxit/wiki/transfer)
