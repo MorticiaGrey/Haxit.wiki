@@ -6,9 +6,10 @@ Attention! This may not make sense unless you've read [Getting Started](https://
 
 (More will likely be added later)
 
-* [cd](https://github.com/MorticiaGrey/Haxit/wiki/cd)
 * [cat](https://github.com/MorticiaGrey/Haxit/wiki/cat)
+* [cd](https://github.com/MorticiaGrey/Haxit/wiki/cd)
 * [clear](https://github.com/MorticiaGrey/Haxit/wiki/clear)
+* [connect](https://github.com/MorticiaGrey/Haxit/wiki/connect)
 * [echo](https://github.com/MorticiaGrey/Haxit/wiki/echo)
 * [edit](https://github.com/MorticiaGrey/Haxit/wiki/edit)
 * [exec (or ./)](https://github.com/MorticiaGrey/Haxit/wiki/exec)
