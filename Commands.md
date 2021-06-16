@@ -18,6 +18,7 @@ Attention! This may not make sense unless you've read [Getting Started](https://
 * [ping](https://github.com/MorticiaGrey/Haxit/wiki/ping)
 * [rm](https://github.com/MorticiaGrey/Haxit/wiki/rm)
 * [sendpacket](https://github.com/MorticiaGrey/Haxit/wiki/sendpacket)
+* [transfer](https://github.com/MorticiaGrey/Haxit/wiki/transfer)
 
 ### Initializing Default Commands
 
