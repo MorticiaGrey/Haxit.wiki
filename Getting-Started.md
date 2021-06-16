@@ -10,6 +10,8 @@ The code can easily be downloaded by using `git clone [url]` or clicking the dow
 
 ## Creating a Basic Scenario
 
+**Note:** The username and password for root are both `root` by default so be sure to change it.
+
 This section will deal with the creation of a simple scenario. To be more specific, it will walk you through one of the default scenarios (The first one, 'Default Scenario 1' to be exact) which comes with the game and hopefully give you a basis upon which to create your own scenarios.
 
 The full code for this scenario can be found [here](https://pastebin.com/90gchVJB).
