@@ -1,6 +1,6 @@
 ## Using in Game
 
-The filesystem is, as of now, very simplistic in game. There's currently no way to create or delete files or folder but that's coming soon. As of now, the only commands are [ls](https://github.com/MorticiaGrey/Haxit/wiki/ls) and [cd](https://github.com/MorticiaGrey/Haxit/wiki/cd). ls lists the files and folders in the current directory, and cd changes the directory to the specified one.
+There are several commands available while to game is running to interact with the filesystem. Many are standard unix commands, such as [ls](https://github.com/MorticiaGrey/Haxit/wiki/ls) or [cd](https://github.com/MorticiaGrey/Haxit/wiki/cd), but there are some which are less standard. Chief among these is the [edit](https://github.com/MorticiaGrey/Haxit/wiki/edit) command. The edit command is used to edit or create files in the current directory. For example, the command `edit test.txt` will create and edit a file named `test.txt` if none exists already, or edit the existing file. To go along with this there is a way to write simple scripts in game. Any file that ends in `.exe` can be executed by typing [./](https://github.com/MorticiaGrey/Haxit/wiki/exec)[file_name.exe]. While executing the contents of these files will be executed like commands as if they were entered by the user. You can also get user input by typing `[get_input]` at any point in a file.
 
 ## Using the API
 
