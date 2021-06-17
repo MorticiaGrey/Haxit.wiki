@@ -6,7 +6,7 @@ This page will walk you through setting up a basic scenario and then playing thr
 
 This game is programmed in java and it's recommended to be at least slightly familiar with java as well as have an IDE. I use Intellij, but anything can be used.
 
-The code can easily be downloaded by using `git clone [url]` or clicking the download button on the github. Once downloaded it can be edited by opening it as a project in your IDE. Alternatively you can download the jar and import as a library.
+The code can easily be downloaded by using `git clone [url]` or clicking the download button on the github. Once downloaded it can be edited by opening it as a project in your IDE. Alternatively you can download the jar and import as a library. And finally, if you aren't going to be adding any scenarios or editing the code, you can download the jar by going to the releases on the github and executing it will allow you to play. The jar can be executed with the command `java -jar Haxit,jar`, but keep in mind it has to be executed with jdk 11.
 
 ## Creating a Basic Scenario
 
