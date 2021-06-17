@@ -1,0 +1,3 @@
+Packets are the object used to store data about a networking action by Haxit. Packet objects can be instanced by providing the ip of the person receiving the packet, the ip of the person sending the packet, the port it is being sent to, the port it is being sent from, and the data it contains in the form of a string. Once a packet object is instanced it can be sent by calling the `send()` method on it.
+
+Packet data is sent in a string mostly for the sake of simplicity, it would of course be possible to have a packet store varying data types with a typed parameter but this causes complexity which was not extensively necessary due to the ease with which you can convert from many data types to a string and back.
